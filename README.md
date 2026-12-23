@@ -4,7 +4,7 @@
 
 **[下载游戏和源码（ZIP）](https://github.com/jsj470/haust-kaiyuan-3d/archive/refs/heads/main.zip)** · [查看单文件入口](index.html) · [代码许可证](LICENSE)
 
-![乾园餐厅西南角游戏截图，玻璃顶扶梯通往二楼](preview.png)
+https://github.com/user-attachments/assets/8080bc4b-a9d5-4268-a41b-ca9407fdf3c5
 
 ## 开始漫游
 
