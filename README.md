@@ -1,10 +1,10 @@
-# 河南科技大学开元校区 3D 漫游
+# HAUST-开元
 
 毕业以后，我常常想念母校，也想念那些年一起上课、吃饭、在校园里闲逛的老朋友。以前从宿舍走到教学楼，再从教学楼走到食堂，一路上说说笑笑，总觉得转眼就到了。如今，很想和他们再走一遍。
 
 于是，我对照地图和照片，把河南科技大学开元校区做成了一座可以在浏览器里自由漫游的 3D 校园。如果你也想念河科大，欢迎回来走走。
 
-**[下载游戏和源码（ZIP）](https://github.com/jsj470/haust-kaiyuan-3d/archive/refs/heads/main.zip)** · [查看单文件入口](index.html) · [代码许可证](LICENSE)
+**[下载游戏和源码（ZIP）](https://github.com/jsj470/HAUST-Kai-Yuan/archive/refs/heads/main.zip)** · [查看单文件入口](index.html) · [代码许可证](LICENSE)
 
 https://github.com/user-attachments/assets/8080bc4b-a9d5-4268-a41b-ca9407fdf3c5
 
