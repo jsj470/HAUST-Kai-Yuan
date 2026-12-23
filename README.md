@@ -6,7 +6,7 @@
 
 **[下载游戏和源码（ZIP）](https://github.com/jsj470/HAUST-Kai-Yuan/archive/refs/heads/main.zip)** · [查看单文件入口](index.html) · [代码许可证](LICENSE)
 
-https://github.com/user-attachments/assets/8080bc4b-a9d5-4268-a41b-ca9407fdf3c5
+https://github.com/user-attachments/assets/10c929c3-9422-4c81-8b2c-f08cb6b6f0ea
 
 ## 重走开元校区
 
